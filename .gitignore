@@ -8,3 +8,6 @@ dist/
 pyproject.toml
 uv.lock
 bell.wav
+setup.sh
+project_plan.md
+cloudflare-tunnel.yaml
