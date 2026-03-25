@@ -1,0 +1,10 @@
+__pycache__/
+*.py[oc]
+.venv/
+build/
+dist/
+*.egg-info
+.env
+pyproject.toml
+uv.lock
+bell.wav

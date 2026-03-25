@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0d0d1a">
+  <title>Sa Ta Na Ma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+
+  <!-- Ambient background grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Setup View -->
+  <div class="view view--setup active">
+    <div class="setup-header">
+      <h1 class="app-title">Sa Ta Na Ma</h1>
+      <p class="app-subtitle">Kirtan Kriya</p>
+    </div>
+
+    <div class="duration-section">
+      <p class="duration-label">Duration</p>
+      <div class="preset-grid">
+        <button class="preset-btn" data-minutes="6">
+          <span class="preset-btn__num">6</span>
+          <span class="preset-btn__unit">min</span>
+        </button>
+        <button class="preset-btn" data-minutes="12">
+          <span class="preset-btn__num">12</span>
+          <span class="preset-btn__unit">min</span>
+        </button>
+        <button class="preset-btn" data-minutes="24">
+          <span class="preset-btn__num">24</span>
+          <span class="preset-btn__unit">min</span>
+        </button>
+        <button class="preset-btn" data-minutes="30">
+          <span class="preset-btn__num">30</span>
+          <span class="preset-btn__unit">min</span>
+        </button>
+      </div>
+      <div class="custom-row">
+        <input class="custom-input" type="number" min="1" max="120" placeholder="Custom" inputmode="numeric" aria-label="Custom duration in minutes">
+        <button class="custom-start-btn" aria-label="Start with custom duration">Begin</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Session View -->
+  <div class="view view--session" aria-live="polite">
+    <div class="session-glow" aria-hidden="true"></div>
+    <div class="phase-label fade-in">Out Loud</div>
+    <div class="phase-time" aria-label="Phase time remaining">0:00</div>
+    <div class="total-time" aria-label="Total time remaining">0:00</div>
+    <div class="phase-segments" aria-hidden="true">
+      <div class="phase-segment future">
+        <div class="phase-segment__fill"></div>
+        <span class="phase-segment__label">Aloud</span>
+      </div>
+      <div class="phase-segment future">
+        <div class="phase-segment__fill"></div>
+        <span class="phase-segment__label">Whisper</span>
+      </div>
+      <div class="phase-segment future">
+        <div class="phase-segment__fill"></div>
+        <span class="phase-segment__label">Silent</span>
+      </div>
+      <div class="phase-segment future">
+        <div class="phase-segment__fill"></div>
+        <span class="phase-segment__label">Whisper</span>
+      </div>
+      <div class="phase-segment future">
+        <div class="phase-segment__fill"></div>
+        <span class="phase-segment__label">Aloud</span>
+      </div>
+    </div>
+    <div class="session-controls">
+      <button class="btn-pause">Pause</button>
+      <button class="btn-reset">Reset</button>
+    </div>
+  </div>
+
+  <!-- Complete View -->
+  <div class="view view--complete">
+    <div class="complete-glow" aria-hidden="true"></div>
+    <div class="complete-message">Session Complete</div>
+    <p class="complete-sub">Sat Nam</p>
+    <button class="btn-done">Return</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
